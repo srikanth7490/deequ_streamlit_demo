@@ -62,7 +62,7 @@ if engine_loaded:
                     )
                     st.bar_chart(status_counts)
 
-                # Show top offending IDs per table/issue
+                # Show offending IDs per table/issue
                 with st.expander("All offending IDs by rule"):
                     if selected_table == "All tables":
                         st.dataframe(offenders_df, use_container_width=True)
